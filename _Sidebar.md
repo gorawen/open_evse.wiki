@@ -1,26 +1,27 @@
   * **OpenEVSE**
     * [Compatibility](OpenEVSE Compatibility)
-    * [Theory of Operation](theory_of_operation.md)
-    * [Basics of J1772](J1772Basics.md)
+    * [Theory of Operation](Theory of operation)
+    * [Basics of J1772](J1772 Basics)
   * **Product Information - Build Guides**
     * [New Guides](http://guides.openevse.com)
-    * [DIY - OpenEVSE PLUS](OpenEVSE_DIY_Plus_spec.md)
-    * [DIY - OpenEVSE with 30A Relays](OpenEVSE_DIY_30A.md)
-    * [DIY - OpenEVSE LCD](OpenEVSE_DIY_LCD_spec.md)
-    * [DIY - OpenEVSE Arduino Shield](OpenEVSE_shield_guide.md)
+    * [DIY - OpenEVSE PLUS](OpenEVSE DIY Plus Spec)
+    * [DIY - OpenEVSE with 30A Relays](OpenEVSE DIY 30A)
+    * [DIY - OpenEVSE LCD](OpenEVSE DIY LCD Spec)
+    * [DIY - OpenEVSE Arduino Shield](OpenEVSE Shield Guide)
   * **Users Guide**
-    * [OpenEVSE Users Guide](Users_Guide.md)
+    * [OpenEVSE Users Guide](Users Guide)
   * **Firmware**
     * [Stable Firmware](https://github.com/lincomatic/open_evse)
     * [BETA Firmware](https://github.com/lincomatic/open_evse/tree/development)
-    * [Load Firmware with Arduino IDE](LoadingFirmware.md)
-    * [Load Firmware with AVRDude](AVRDUDE.md)
-    * [Load Firmware with Atmel Studio](AtmelStudio.md)
+    * [Load Firmware with Arduino IDE](Loading Firmware)
+    * [Load Firmware with AVRDude](AVRDUDE)
+    * [Load Firmware with Atmel Studio](Atmel Studio)
   * **How to...**
-    * [Set Default Current](MaxCurrent.md)
-    * [Solder](How_to_Solder.md)
+    * [Set Default Current](Max Current)
+    * [Solder](How to Solder)
+    * [Resistors](Resistor Guide)
   * **Testing**
-    * [Testing your EVSE](EVSE_TESTING.md)
+    * [Testing your EVSE](EVSE TESTING)
   * **Discussion - Forum**
     * [OpenEVSE Forum](http://groups.google.com/group/OpenEVSE)
   * **Support**
