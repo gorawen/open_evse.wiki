@@ -1,5 +1,5 @@
   * **OpenEVSE**
-    * [Compatibility](OpenEVSE_Compatibility.md)
+    * [Compatibility](OpenEVSE Compatibility)
     * [Theory of Operation](theory_of_operation.md)
     * [Basics of J1772](J1772Basics.md)
   * **Product Information - Build Guides**
