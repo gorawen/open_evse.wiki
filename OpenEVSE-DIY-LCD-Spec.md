@@ -40,16 +40,13 @@ http://open-evse.googlecode.com/files/RGB_i2c_v1plusRTC_TH.zip
 | Battery holder | 12mm      | Keystone Electronics | 1            |                 | 3000K-ND        |
 | Battery  | CR1220    | Battery  | 1            | Misc            |                 |
 
-## Resistor Code
-Here is a handy Resistor chart created by Bret Victor.
-![http://worrydream.com/ResistorDecoder/resistors.png](http://worrydream.com/ResistorDecoder/resistors.png)
-Here is a Printable PDF:
-http://worrydream.com/ResistorDecoder/resistors.pdf
-
 ## Soldering
 
-[![](http://mightyohm.com/blog/wp-content/uploads/2011/04/FullSolderComic_EN_Page_1_resized.png)](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+See [How to Solder](How to Solder)
 
+## Resistor Code
+
+See [Resistor Guide](Resistor Guide)
 
 ## Assembly
 ![http://cdn.shopify.com/s/files/1/0249/6207/products/IMG_9091_1024x1024.jpg](http://cdn.shopify.com/s/files/1/0249/6207/products/IMG_9091_1024x1024.jpg)
