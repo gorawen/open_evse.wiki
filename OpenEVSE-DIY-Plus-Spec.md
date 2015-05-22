@@ -65,13 +65,11 @@ http://open-evse.googlecode.com/files/DIY_OpenEVSE_PLUS.zip
 
 ## Soldering
 
-[![](http://mightyohm.com/blog/wp-content/uploads/2011/04/FullSolderComic_EN_Page_1_resized.png)](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+See [How to Solder](How to Solder)
 
 ## Resistor Code
-Here is a handy Resistor chart created by Bret Victor.
-![http://worrydream.com/ResistorDecoder/resistors.png](http://worrydream.com/ResistorDecoder/resistors.png)
-Here is a Printable PDF:
-http://worrydream.com/ResistorDecoder/resistors.pdf
+
+See [Resistor Guide](Resistor Guide)
 
 # Assembly Guide
 
